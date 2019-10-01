@@ -1,4 +1,4 @@
-''' What is fastNf? What is Nf? '''
+=== What is fastNf? What is Nf? ===
 
 This is the source code for "fastNf", a C++ program to calculate Nf for a
 given MSA. "fastNf" re-implements "calNf" C++ style vector operations into
@@ -28,13 +28,17 @@ I[ ] is Iverson bracket, which equals to 1 if the condition in the bracket
 
 You can compile the fastNf program by:
 
+```bash
 $ cd src
 $ make fastNf
+```
 
 The simplest way to run fastNf is just provide the PSICOV format alignment
 seq.aln and the sequence identity cutoff Scut=0.8
 
+```bash
 $ fastNf seq.aln 0.8
+```
 
 In the above example, setting the last argument to 0.8 or to 80 will give
 the same result, as in the second case, calNf assumes 80 is percentage
