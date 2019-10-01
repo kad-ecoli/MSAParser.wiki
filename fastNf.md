@@ -1,4 +1,4 @@
-=== What is fastNf? What is Nf? ===
+### What is fastNf? What is Nf?
 
 This is the source code for "fastNf", a C++ program to calculate Nf for a
 given MSA. "fastNf" re-implements "calNf" C++ style vector operations into
@@ -24,7 +24,7 @@ sequence i and sequence j.
 I[ ] is Iverson bracket, which equals to 1 if the condition in the bracket
 (Sij > Scut) is true, and equals to 0 otherwise.
 
-''' How to use fastNf? '''
+### How to use fastNf?
 
 You can compile the fastNf program by:
 
@@ -47,7 +47,7 @@ example calculate the exact Nf, which is time consuming to obtain, calNf
 has many option to obtain approximate Nf. A comprehesive document on this
 option can be obtain by running calNf without argument.
 
-''' Is Nf a reasonable measurement of sequence diversity? '''
+### Is Nf a reasonable measurement of sequence diversity?
 
 In this section, we check a simple example to see whether Nf make sense.
 Let us use the notation "Neff" to represent the summation in equation (1),
