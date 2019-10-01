@@ -121,9 +121,7 @@ Neff = sum ( --------------------------- )
              i=N/2+1  1 +  0 +  (N/2 -1)
 ```
 
-        Here, note that from (3) to (4), the last summation equals to
-        (N/2 -1), not N/2. This is because we only consider j!=i in the
-        last summation. Continuing on equation (4):
+Here, note that from (3) to (4), the last summation equals to (N/2 -1), not N/2. This is because we only consider j!=i in the last summation. Continuing on equation (4):
 
 ```
                  N    
